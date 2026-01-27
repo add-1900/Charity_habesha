@@ -1,0 +1,331 @@
+
+
+{% load static %}
+
+<!doctype html>
+<html class="no-js" lang="en">
+
+
+    <head>
+        <meta charset="utf-8">
+        <meta http-equiv="x-ua-compatible" content="ie=edge">
+        <title>Habesha Volunteer Works</title>
+        <meta name="description" content=" Habesha Voulnteer Works support elderly people and women with economic difficulties . Join us  and become our family.">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+
+        <!-- Favicon
+            ============================================ -->
+        <link rel="shortcut icon" type="image/x-icon" href="{% static 'img/logo/logo.png' %}">
+        <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.10.0/css/all.min.css" rel="stylesheet">
+        <link href="{% static 'img/logo/logo.png' %}" rel="icon">
+
+        <!-- master CSS
+            ============================================ -->
+        <link rel="stylesheet" href="{% static 'css/master.css' %}">
+        <link rel="stylesheet" href="{% static 'css/scrollx.css' %}">
+        <link rel="stylesheet" href="{% static 'css/we.css' %}">
+        <link rel="stylesheet" href="{% static 'css/lightbox.css' %}">
+
+        <!-- Color Css Files Start -->
+        <link rel="alternate stylesheet" type="text/css" href="{% static 'switcher/color-one.css' %}" title="color-one" media="screen" />
+        <link rel="alternate stylesheet" type="text/css" href="{% static 'switcher/color-two.css' %}" title="color-two" media="screen" />
+        <link rel="alternate stylesheet" type="text/css" href="{% static 'switcher/color-three.css' %}" title="color-three" media="screen" />
+        <link rel="alternate stylesheet" type="text/css" href="{% static 'switcher/color-four.css' %}" title="color-four" media="screen" />
+        <link rel="alternate stylesheet" type="text/css" href="{% static 'switcher/color-five.css' %}" title="color-five" media="screen" />
+        <link rel="alternate stylesheet" type="text/css" href="{% static 'switcher/color-six.css' %}" title="color-six" media="screen" />
+        <link rel="alternate stylesheet" type="text/css" href="{% static 'switcher/color-seven.css' %}" title="color-seven" media="screen" />
+        <link rel="alternate stylesheet" type="text/css" href="{% static 'switcher/color-eight.css' %}" title="color-eight" media="screen" />
+        <link rel="alternate stylesheet" type="text/css" href="{% static 'switcher/color-nine.css' %}" title="color-nine" media="screen" />
+        <link rel="alternate stylesheet" type="text/css" href="{% static 'switcher/color-ten.css' %}" title="color-ten" media="screen" />
+        <link rel="alternate stylesheet" type="text/css" href="{% static 'switcher/color-eleven.css' %}" title="color-eleven" media="screen" />
+        <link rel="alternate stylesheet" type="text/css" href="{% static 'switcher/color-twelv.css' %}" title="color-twelve" media="screen" />
+        <link rel="alternate stylesheet" type="text/css" href="{% static 'switcher/pattren1.css' %}" title="pattren1" media="screen" />
+        <link rel="alternate stylesheet" type="text/css" href="{% static 'switcher/pattren2.css' %}" title="pattren2" media="screen" />
+        <link rel="alternate stylesheet" type="text/css" href="{% static 'switcher/pattren3.css' %}" title="pattren3" media="screen" />
+        <link rel="alternate stylesheet" type="text/css" href="{% static 'switcher/pattren4.css' %}" title="pattren4" media="screen" />
+        <link rel="alternate stylesheet" type="text/css" href="{% static 'switcher/pattren5.css' %}" title="pattren5" media="screen" />
+        <link rel="alternate stylesheet" type="text/css" href="{% static 'switcher/background1.css' %}" title="background1" media="screen" />
+        <link rel="alternate stylesheet" type="text/css" href="{% static 'switcher/background2.css' %}" title="background2" media="screen" />
+        <link rel="alternate stylesheet" type="text/css" href="{% static 'switcher/background3.css' %}" title="background3" media="screen" />
+        <link rel="alternate stylesheet" type="text/css" href="{% static 'switcher/background4.css' %}" title="background4" media="screen" />
+        <link rel="alternate stylesheet" type="text/css" href="{% static 'switcher/background5.css' %}" title="background5" media="screen" />
+        <link href="https://stackpath.bootstrapcdn.com/bootstrap/4.4.1/css/bootstrap.min.css' " rel="stylesheet">
+
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fancyapps/ui/dist/fancybox.css" />
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<script src="https://cdn.jsdelivr.net/npm/@fancyapps/ui/dist/fancybox.umd.js"></script>
+
+        <!-- Color Css Files End -->
+
+    </head>
+
+    <body>
+
+        <div class="mobile-menu-area">
+            <div class="container">
+                <div class="row">
+                    <div class="mobile-menu">
+                        <nav id="dropdown">
+                            <ul class="nav">
+                                <li><a href="{% url 'index' %}">Home</a></li>
+                                <li><a href="{% url 'about' %}">About Us</a></ol>
+                                <li><a href="{% url 'team' %}">Team </a></li>
+                                <li><a href="{% url 'gallery' %}"> Gallery</a></li>
+                                <li><a href="{% url 'achievement' %}"> Achievements</a></li>
+                                <li><a href="{% url 'event' %}">Events</a></li>
+                                {% comment %} <li><a href="{% url 'blog' %}">Blogs</a></li> {% endcomment %}
+                                <li><a href="{% url 'contact' %}">Contact Us</a></li>
+                                {% if request.user.is_authenticated %}
+                                     <li><a href="{% url 'admin_core:dashboard' %}">Admin</a></li>
+                                {% endif %}
+                                
+                            </ul>
+                        </nav>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+
+        <header class="header-home header" style="padding-top: 30px;">
+            <div class="navbar">
+                <div class="logo"><a href="#"><img src="{% static 'img/logo/logo.png' %}" alt="" style="height: 70px;"></a></div>
+                <ul class="links a main-menu">
+                    <ol><a href="{% url 'index' %}" class="a {% block home %}  {% endblock %} ">Home</a></ol>
+                    <ol><a href="{% url 'about' %}" class="a {% block about %}  {% endblock %} ">About Us</a></ol>
+                    <ol><a href="{% url 'team' %}" class="a {% block team %}  {% endblock %} ">Team </a></ol>
+                    <ol><a href="{% url 'gallery' %}" class="a {% block gallery %}  {% endblock %} "> Gallery</a></ol>
+                    <ol><a href="{% url 'achievement' %}" class="a {% block achievement %}  {% endblock %} ">Achievements</a></ol>
+                    <ol><a href="{% url 'event' %}" class="a {% block event %}  {% endblock %} ">Events</a></ol>
+                    {% comment %} <ol><a href="{% url 'blog' %}" class="a {% block blog %}  {% endblock %} ">Blogs</a></ol> {% endcomment %}
+                    <ol><a href="{% url 'contact' %}"class="a {% block contact %}  {% endblock %} ">Contact Us</a></ol>
+                     {% if request.user.is_authenticated %}
+                        <ol><a href="{% url 'admin_core:dashboard' %}"class="a">Admin</a></ol>
+                     {%endif%}
+                </ul>
+                <div class="toggle_btn">
+                    <i class="fa-solid fa-bars"></i>
+                </div>
+            </div>
+        </header>
+
+        {% if not index %}
+
+        
+            <section class="page-title-area">
+                <div class="container">
+                    <div class="row">
+                        <div class="col-sm-12 position-relative">
+                            <div class="page-title text-center">
+                                <h1>{% block page %} {% endblock %}</h1>
+                            </div>
+                            <div class="breadcrumbs-area  text-center">
+                                <ol class="breadcrumbs">
+                                    <li><a href="{% url 'index' %}">Home</a></li>
+                                    {% if detail %}
+                                    <li><a href="{% url 'blog' %}">Blog</a></li>
+                                    <li class="active">Blog Detail </li>
+                                    {% else %}
+                                    <li class="active">{% block title %} {% endblock %} </li>
+                                    {% endif %}
+                                    
+                                </ol>
+                            </div>
+                            <div class="back-home">
+                                <a href="{% url 'index' %}"><i class="fa fa-arrow-left" aria-hidden="true"></i> BACK TO HOME</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            
+            </section>
+
+  
+
+        {% endif %}
+        
+
+        {% block content %} {% endblock %}
+
+        
+        <footer>
+            <div class="footer-top pt-50 pb-50">
+                <div class="footer-widget-area">
+                    <div class="container">
+                        <div class="row gy-4">
+                            
+                            <!-- Start footer widget -->
+                            <div class="col-sm-6 col-lg-4 ">
+                                
+                                <div class="footer-widget widget-one">
+                                    
+                                    <div class="footer-widget-title">
+                                        <h3>ABOUT US</h3>
+                                    </div>
+                                    <div class="widget-about-content">
+                                        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nulla id tincidunt risus. </p>
+                                    </div>
+                                    <div class="widget-contact-content">
+                                        <h3>CONTACT US</h3>
+                                        <a href="tel:0123456789">Phone : 0123456789</a>
+                                        <a href="mailto:demo@example.com">Email :  habesha@gmail.com</a>
+                                        <p>Address : Debre birhan, Amhara, Ethiopia .</p>
+                                    </div>
+                                    
+                                </div>
+                            </div>
+                            
+                            <!-- End footer widget -->
+                            <!-- Start footer widget -->
+                            {% comment %} <div class="col-sm-6 col-lg-2">
+                                <div class="footer-widget widget-two">
+                                    <div class="footer-widget-title">
+                                        <h3>OUR PROJECT</h3>
+                                    </div>
+                                    <nav>
+                                        <ul>
+                                            <li><a href="#">Water Surve</a></li>
+                                            <li><a href="#">Education for all</a></li>
+                                            <li><a href="#">Treatment</a></li>
+                                            <li><a href="#">Food Serving</a></li>
+                                            <li><a href="#">Cloth</a></li>
+                                            <li><a href="#">Selter Project</a></li>
+                                        </ul>
+                                    </nav>
+                                </div>
+                            </div> {% endcomment %}
+                            <!-- End footer widget -->
+                            <!-- Start footer widget -->
+                            <div class="col-sm-6 col-lg-2">
+                                <div class="footer-widget widget-two">
+                                    <div class="footer-widget-title">
+                                        <h3>QUCIK LINK</h3>
+                                    </div>
+                                    <nav>
+                                        <ul>
+                                            <li><a href="{% url 'index' %}">Home</a></li>
+                                            <li><a href="{% url 'about' %}">About</a></li>
+                                            <li><a href="{% url 'gallery' %}">Gallery</a></li>
+                                            {% comment %} <li><a href="{% url 'blog' %}">Blogs</a></li> {% endcomment %}
+                                            <li><a href="{% url 'event' %}">Event</a></li>
+                                            <li><a href="{% url 'contact' %}">Contact</a></li>
+                                             {% if request.user.is_authenticated %}
+                                                 <li><a href="{% url 'admin_core:dashboard' %}">Admin</a></li>
+                                             {% endif %}
+                                        </ul>
+                                    </nav>
+                                </div>
+                            </div>
+                            <!-- End footer widget -->
+                            <!-- Start footer widget -->
+                                <div class="col-sm-6 col-lg-2">
+                                    <div class="footer-widget widget-two">
+                                        <div class="footer-widget-title">
+                                            <h3>Donate</h3>
+                                        </div>
+                                        <nav  class="footer-bank">
+                                          <ul>
+                                             {% for donate in donates %}
+                                                <li>{{donate.bankName}}: {{donate.account}}</li>
+                                            {% endfor %}
+                                              
+                                          </ul>
+                                        
+                                        </nav>
+                                    </div>
+                                </div>
+                            <!-- End footer widget -->
+                            <!-- Start footer widget -->
+                                <div class="col-sm-6 col-lg-2">
+                                    <div class="footer-widget widget-two">
+                                        <div class="footer-widget-title">
+                                            <h3>Follow us</h3>
+                                        </div>
+                                        <nav  class="footer-bank">
+                                          <ul>
+                                             <li><a href="#"><i class="fab fa-facebook" aria-hidden="true"></i></a></li>
+                                        <li><a href="#"><i class="fab fa-twitter" aria-hidden="true"></i></a></li>
+                                        <li><a href="#"><i class="fab fa-google-plus" aria-hidden="true"></i></a></li>
+                                        <li><a href="#"><i class="fab fa-linkedin" aria-hidden="true"></i></a></li>
+                                              
+                                          </ul>
+                                        
+                                        </nav>
+                                    </div>
+                                </div>
+                            <!-- End footer widget -->
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <div class="container">
+                    <div class="row">
+                        <div class="col-md-8">
+                            <div class="copyright">
+                                <p> &copy;
+                                    <script>
+                                        document.write(new Date().getFullYear() + ' ');
+                                    </script> <strong> Habesha  </strong> Made with <i class="fa fa-heart"></i>  by <a href="https://debolx.com/" target="_blank"><strong>Debol Engineering</strong></a></a>
+                                </p>
+                            </div>
+                        </div>
+                        </div>
+                    <div class="" id="back-top"></div>
+                </div>
+            </div>
+        </footer>
+
+        <div id="loader" class="show">
+            <div class="loader"></div>
+        </div>
+           
+    </body>
+
+
+    <script>
+        window.addEventListener("scroll", function(){
+        var header = document.querySelector('.header');
+        header.classList.toggle("sticky", window.scrollY > 0);
+        });
+
+
+  setTimeout(function() {
+    let alerts = document.querySelectorAll('.alert');
+    alerts.forEach(alert => alert.style.display = 'none');
+  }, 5000); 
+</script>
+
+    <script src="{% static 'js/vendor/modernizr-3.6.0.min.js' %}"></script>
+    <script src="{% static 'js/vendor/jquery-3.6.0.min.js' %}"></script>
+    <script src="{% static 'js/vendor/jquery-migrate-3.3.2.min.js' %}"></script>
+    <script src="{% static 'js/bootstrap.bundle.min.js' %}"></script>
+    <script src="{% static 'js/owl.carousel.min.js' %}"></script>
+    <script src="{% static 'js/jquery.nivo.slider.pack.js' %}"></script>
+    <script src="{% static 'js/jquery.mixitup.min.js' %}"></script>
+    <script src="{% static 'js/jquery.magnific-popup.min.js' %}"></script>
+    <script src="{% static 'js/jquery.meanmenu.js' %}"></script>
+    <script src="{% static 'js/jquery.syotimer.min.js' %}"></script>
+    <script src="{% static 'js/wow.js' %}"></script>
+    <script src="{% static 'js/jquery.scrollUp.min.js' %}"></script>
+    <script src="{% static 'js/jquery.ajaxchimp.min.js' %}"></script> 
+    <script src="{% static 'js/plugins.js' %}"></script> 
+    <script>
+        new WOW().init();
+    </script> 
+    <script src="{% static 'js/styleswitch.js' %}"></script> 
+    <script src="{% static 'js/main.js' %}"></script> 
+    <script src="{% static 'js/scrollx/jquery.min.js' %}"></script>
+    <script src="{% static 'js/scrollx/jquery-migrate-3.0.1.min.js' %}"></script>
+    <script src="{% static 'js/scrollx/jquery.waypoints.min.js' %}"></script>
+    <script src="{% static 'js/scrollx/jquery.stellar.min.js' %}"></script>
+    <script src="{% static 'js/scrollx/owl.carousel.min.js' %}"></script>
+    <script src="{% static 'js/scrollx/aos.js' %}"></script>
+    <script src="{% static 'js/scrollx/scrollax.min.js' %}"></script>
+    <script src="{% static 'js/scrollx/main.js' %}"></script>
+    <script src="{% static 'js/lightbox-plus-jquery.js' %}"></script>
+    <script src="https://code.jquery.com/jquery-3.4.1.min.js'"></script>
+
+
+</html>

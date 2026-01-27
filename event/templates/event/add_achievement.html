@@ -1,0 +1,33 @@
+{% extends 'admin_core/base.html' %}
+{% load static %}
+{% block achievement %} current {% endblock %}
+
+{% block title %}  {{title_a}} {% endblock %}
+
+{% block content %}
+
+
+    <div class="container">
+        <div class="form-container">
+            <h2> {{title_a}}</h2>
+            <form action="" method="post" enctype="multipart/form-data">
+                 {% csrf_token %}
+                 <div class="form-group">
+                    <label for="fileUpload">Achievement Image:</label>
+                    {{form.achievement_img}}
+                </div>
+
+                <div class="form-group">
+                    <label for="name">Achievement:</label>
+                    {{form.achievement}}
+                </div>
+                <h2>{{title_r}}</h2>
+                <div class="form-group">
+                    <label for="name">Recognition Img:</label>
+                    {{form.recognition_img}}
+                </div>
+                <button type="submit" class="submit">Submit</button>
+            </form>
+        </div>
+    </div>
+{% endblock content %}

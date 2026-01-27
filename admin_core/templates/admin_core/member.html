@@ -1,0 +1,128 @@
+{% extends 'admin_core/base.html' %}
+{% load static %}
+{% block member %} current {% endblock %}
+
+{% block title %}  Achievement {% endblock %}
+
+{% block content %}
+    
+     <main id="pgmain">
+     <!-- Language: HTML, CSS -->
+
+
+   <a href="{% url 'member:newMember' %}"> <button class="tbtn btn-add">+ Add New Member</button></a> <br><br>
+  <div class="np-2">
+
+    <div class="column" style="width: 100%">
+            <table class="test">
+        <thead>
+        <tr>
+            <th>Member Name</th>
+            <th>Member department</th>
+            <th>Member Image</th>
+            <th>Platforms</th>
+            <th>Actions</th>
+        </tr>
+        </thead>
+    {% for member in member_page_obj %}
+        <tbody>
+            <tr>
+                <td>{{member.name}}</td>
+                <td>{{member.department}}</td>
+                <td><img src="{{ member.member_img.url }}" alt="" class="gallery_media"></td>
+                <td>
+                     {% for media in member.social_links.all %}
+                        <a href="{{ media.url }}">
+                            <i class="fab fa-{{ media.platform|lower }}"></i> 
+                        </a>
+                    {% endfor %}
+                </td>
+                <td>
+
+                <a href="{% url 'member:editMember' member.id %}"> <button class="tbtn btn-edit">Edit</button></a>
+                <a href="{% url 'member:deleteMember' member.id %}" 
+        class="tbtn btn-delete" 
+        onclick="return confirm('Are you sure to delete / {{member.name}} /?')">
+        Delete
+        </a>
+
+                </td>
+            </tr>
+    </tbody>
+    {% endfor %}
+  </table><br>
+  <div class="pagination">
+  <span class="step-links">
+    {% if member_page_obj.has_previous %}
+      <a href="?member_page=1">&laquo; first</a>
+      <a href="?member_page={{ member_page_obj.previous_page_number }}">previous</a>
+    {% endif %}
+
+    <span class="current">
+      Page {{ member_page_obj.number }} of {{ member_page_obj.paginator.num_pages }}
+    </span>
+
+    {% if member_page_obj.has_next %}
+      <a href="?member_page={{ member_page_obj.next_page_number }}">next</a>
+      <a href="?member_page={{ member_page_obj.paginator.num_pages }}">last &raquo;</a>
+    {% endif %}
+  </span>
+</div><br>
+
+   <a href="{% url 'member:newPlatform' %}"> <button class="tbtn btn-add">+ Add New Platform</button></a> <br><br>
+      <table class="test">
+        <thead>
+        <tr>
+            <th>Platform Name</th>
+            <th>Platform URL</th>
+            <th>Member Name</th>
+            <th>Actions</th>
+        </tr>
+        </thead>
+    {% for platform in platform_page_obj %}
+        <tbody>
+            <tr>
+                <td>{{platform.platform}}</td>
+                <td><a href="{{platform.url}}" style="text-decoration: none;color: white">URL</a></td>
+                <td>{{platform.team_member}}</td>
+                
+                <td>
+
+                <a href="{% url 'member:editPlatform' platform.id %}"><button class="tbtn btn-edit">Edit</button></a>
+                <a href="{% url 'member:deletePlatform' platform.id %}" 
+        class="tbtn btn-delete" 
+        onclick="return confirm('Are you sure to delete / {{platform.platform}} /?')">
+        Delete
+        </a>
+
+                </td>
+            </tr>
+    </tbody>
+    {% endfor %}
+  </table>
+    <div class="pagination">
+  <span class="step-links">
+    {% if platform_page_obj.has_previous %}
+      <a href="?platform_page=1">&laquo; first</a>
+      <a href="?platform_page={{ platform_page_obj.previous_page_number }}">previous</a>
+    {% endif %}
+
+    <span class="current">
+      Page {{ platform_page_obj.number }} of {{ platform_page_obj.paginator.num_pages }}
+    </span>
+
+    {% if platform_page_obj.has_next %}
+      <a href="?platgorm_page={{ platform_page_obj.next_page_number }}">next</a>
+      <a href="?platform_page={{ platform_page_obj.paginator.num_pages }}">last &raquo;</a>
+    {% endif %}
+  </span>
+</div><br>
+    </div>
+
+
+  </div>
+
+
+
+    </main>
+{% endblock content %}

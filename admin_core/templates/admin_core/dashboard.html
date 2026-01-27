@@ -1,0 +1,52 @@
+{% extends 'admin_core/base.html' %}
+{% load static %}
+{% block dashboard %} current {% endblock %}
+
+{% block title %}  Dashboard {% endblock %}
+
+{% block content %}
+     <main id="pgmain">
+     <!-- Language: HTML, CSS -->
+
+<h1 class="np-10">Dashboard</h1>
+   <div class="dashboard">
+    <div class="card" style="background-color: #283039">
+      <h2>Galleries</h2>
+      <p>{{total_gallery}}</p>
+    </div>
+    <div class="card" style="background-color: #283039">
+      <h2>Banks</h2>
+      <p>{{total_doante}}</p>
+    </div>
+    <div class="card" style="background-color: #283039">
+      <h2>Messages</h2>
+      <p>{{total_msg}}</p>
+    </div>
+    <div class="card" style="background-color: #283039">
+      <h2>Team Members</h2>
+      <p>{{total_members}}</p>
+    </div>
+   
+  </div>
+   <h1 class="np-10">Quick Action</h1>
+  <div class="dashboard">
+    <div class="card" style="background-color: transparent">
+      <h2>Galleries</h2>
+      <a href="{% url 'gallery:newGallery' %}"> <button class="tbtn btn-add">+ Add New Gallery</button></a>
+    </div>
+    <div class="card" style="background-color: transparent">
+      <h2>Banks</h2>
+      <a href="{% url 'contact:newDonate' %}"> <button class="tbtn btn-add">+ Add New Bank</button></a>
+    </div>
+    <div class="card" style="background-color: transparent">
+      <h2>Achievement</h2>
+      <a href="{% url 'event:addAchievement' %}"> <button class="tbtn btn-add">+ Add New Achievement</button></a>
+    </div>
+    <div class="card" style="background-color: transparent">
+      <h2>Team Members</h2>
+      <a href="{% url 'member:newMember' %}"> <button class="tbtn btn-add">+ Add New Member</button></a>
+    </div>
+   
+  </div>
+    </main>
+{% endblock %}

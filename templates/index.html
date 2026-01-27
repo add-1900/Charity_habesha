@@ -1,0 +1,403 @@
+
+{% extends 'base.html' %}
+{% load static %}
+{% block home %} active-nav {% endblock %}
+    {% block content %}
+
+        <section class="home-slider owl-carouselx">
+
+
+        <div class="slider-item" style="background-image: url('/static/img/slider/slide-three.jpg'); z-index: 1;">
+        
+
+            <div class="overlay"></div>
+        
+            <div class="containerx">
+            <div class="rowx slider-text align-items-center" data-scrollax-parent="true">
+                <div class=" col-md  col-sm-12 ftco-animate" data-scrollax=" properties: { translateY: '70%' }">
+                <!-- <h1 class="mb-4" data-scrollax="properties: { translateY: '30%', opacity: 1.6 }">Modern Dentistry in a Calm
+                    and Relaxed Environment</h1> -->
+                    <div class="text-center flex-hero">
+                        <h1 class="title1 wow zoomIn animated" data-wow-duration="1s" data-wow-delay="300ms" style="visibility: visible; animation-duration: 1s; animation-delay: 300ms; animation-name: zoomIn;"class="text-center">ሀበሻ የአረጋውያን መርጃ ማዕከል </h1>
+                        <p class="wow zoomIn animated" data-wow-duration="1s" data-wow-delay="600ms" style="visibility: visible; animation-duration: 1s; animation-delay: 600ms; animation-name: zoomIn;" class="text-center">Habesha Home For Elderly And Needy Development Association. </p>
+                        <div class="slider-button-area wow zoomIn animated" data-wow-duration="1s" data-wow-delay="900ms" style="visibility: visible; animation-duration: 1s; animation-delay: 900ms; animation-name: zoomIn; align-self: center;">
+                            <a href="{% url 'about' %}" class="btn-lg">LEARN MORE</a>
+                        </div> 
+                    </div>
+                <!-- <p class="mb-4" data-scrollax="properties: { translateY: '30%', opacity: 1.6 }">A small river named Duden
+                    flows by their place and supplies it with the necessary regelialia.</p>
+                <p data-scrollax="properties: { translateY: '30%', opacity: 1.6 }"><a href="#"
+                    class="btn btn-primary px-4 py-3">Make an Appointment</a></p> -->
+                </div>
+            </div>
+            </div>
+        </div>
+        <div class="slider-item" style="background-image: url('static/img/slider/slide-two.jpg');">
+
+            <div class="overlay"></div>
+            <div class="containerx">
+            <div class="rowx slider-text align-items-center" data-scrollax-parent="true">
+                <div class="col-md col-sm-12 ftco-animate flex-hero" data-scrollax=" properties: { translateY: '70%' }">
+                    <div class="text-center flex-hero">
+                        <h1 class="title1 wow zoomIn animated" data-wow-duration="1s" data-wow-delay="4900ms" style="visibility: visible; animation-duration: 1s; animation-delay: 300ms; animation-name: zoomIn;"class="text-center">መልካም ስራ ለራስ ነው።</h1>
+                        <p class="wow zoomIn animated" data-wow-duration="1s" data-wow-delay="5200ms" style="visibility: visible; animation-duration: 1s; animation-delay: 600ms; animation-name: zoomIn;" class="text-center">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc quis ante commodo, dictum lectus suscipit. Quisque nec ullamcorper elit, nec fermentum metus.</p>
+                        <div class="slider-button-area wow zoomIn animated" data-wow-duration="1s" data-wow-delay="5500ms" style="visibility: visible; animation-duration: 1s; animation-delay: 900ms; animation-name: zoomIn; align-self: center;">
+                            <a href="{% url 'about' %}" class="btn-lg">LEARN MORE</a>
+                        </div> 
+                    </div>
+                </div>
+            </div>
+            </div>
+        </div>
+        </section>
+
+        <section class="about-content-area pt-90 pb-60">
+            <div class="container">
+                <div class="row gy-5">
+                    <div class="col-lg-6">
+                        <div class="about-content">
+                            <!-- Start section title -->
+                            <div class="section-title text-center">
+                                <h2>About <span>Us</span></h2>
+                                <img src="{% static 'img/title-bottom.png' %}" alt="">
+                            </div>
+                            <!-- End section title -->
+                            <p>Habesha Home For Elderly And Needy Development Association found in Debre Birhan,and It is not only an organization that respects the rights and privileges of all people, regardless of color, race, 
+                                nationality or religion, but also a great family where people can live in love and tolerance under one roof.
+                             </p>
+                            <p>Etiam ut erat et nisi pulvinar accumsan. Curabitur imperdiet at sem vel elementum. Sed eget vestibulum purus. Quisque rhoncus leo vitae sem 
+                                scelerisque varius.
+                            </p>
+                            <div class="about-button btn-lg-f bo-ra-3">
+                                <a href="{% url 'about' %}">More about</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-6">
+                        <div class="about-image">
+                            <img src="{% static 'img/about/abt.jpg' %}" alt="">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <div class="service" style="background-image: url('/static/img/help-us-bg.jpg');">
+            <div class="container">
+                <div class="section-header text-center">
+                    <!-- Start section title -->
+                    <div class="section-title text-center span-service">
+                        <h2>What We <span>Do</span></h2>
+                        <img src="{% static 'img/title-bottom.png' %}" alt="">
+                    </div>
+                    <!-- End section title -->
+                </div>
+                <div class="row">
+                    <div class="col-lg-4 col-md-6">
+                        <div class="service-item">
+                            <div class="service-icon">
+                                <i class="fas fa-home"></i>
+                            </div>
+                            <div class="service-text">
+                                <h3>Home Assistance</h3>
+                                <p>Lorem ipsum dolor sit amet elit. Phase nec preti facils ornare velit non metus tortor</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 col-md-6">
+                        <div class="service-item">
+                            <div class="service-icon">
+                                <i class="fas fa-user-tie"></i>
+                            </div>
+                            <div class="service-text">
+                                <h3>Inhouse Assistance</h3>
+                                <p>Lorem ipsum dolor sit amet elit. Phase nec preti facils ornare velit non metus tortor</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 col-md-6">
+                        <div class="service-item">
+                            <div class="service-icon">
+                                <i class="fas fa-medkit"></i>
+                            </div>
+                            <div class="service-text">
+                                <h3>Health Care</h3>
+                                <p>Lorem ipsum dolor sit amet elit. Phase nec preti facils ornare velit non metus tortor</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 col-md-6">
+                        <div class="service-item">
+                            <div class="service-icon">
+                                <i class="fas fa-money-bill"></i>
+                            </div>
+                            <div class="service-text">
+                                <h3>Finacial Suppont</h3>
+                                <p>Lorem ipsum dolor sit amet elit. Phase nec preti facils ornare velit non metus tortor</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 col-md-6">
+                        <div class="service-item">
+                            <div class="service-icon">
+                                <i class="fas fa-home"></i>
+                            </div>
+                            <div class="service-text">
+                                <h3>Shelter Facilities</h3>
+                                <p>Lorem ipsum dolor sit amet elit. Phase nec preti facils ornare velit non metus tortor</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 col-md-6">
+                        <div class="service-item">
+                            <div class="service-icon">
+                                <i class="fas fa-bread-slice"></i>
+                            </div>
+                            <div class="service-text">
+                                <h3>Healthy Food</h3>
+                                <p>Lorem ipsum dolor sit amet elit. Phase nec preti facils ornare velit non metus tortor</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="event">
+            <div class="container">
+                <div class="section-header text-center">
+                    <!-- Start section title -->
+                    <div class="section-title text-center">
+                        <h2>Upcoming <span>Events</span></h2>
+                        <img src="{% static 'img/title-bottom.png' %}" alt="">
+                    </div>
+                    <!-- End section title -->
+                    <h2 class="service-p" style="color: #000;">We believe that we can save more lifes with you</h2>
+                </div>
+                <div class="row">
+                    <div class="col-lg-6">
+                        <div class="event-item">
+                            <img src="{% static 'img/event/event-one.jpg' %}" alt="Image">
+                            <div class="event-content">
+                                <div class="event-meta">
+                                    <p><i class="fa fa-calendar-alt"></i>01-Jan-45</p>
+                                    <p><i class="far fa-clock"></i>8:00 - 10:00</p>
+                                    <p><i class="fa fa-map"></i>New York</p>
+                                </div>
+                                <div class="event-text">
+                                    <h3>Lorem ipsum dolor sit</h3>
+                                    <p>
+                                        Lorem ipsum dolor sit amet elit. Neca pretim miura bitur facili ornare velit non vulpte liqum metus tortor
+                                    </p>
+                                    <a class="btn btn-custom" href="">Join Now</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-6">
+                        <div class="event-item">
+                            <img src="{% static 'img/about/prst.jpg' %}" alt="Image">
+                            <div class="event-content">
+                                <div class="event-meta">
+                                    <p><i class="fa fa-calendar-alt"></i>23-Feb-2025</p>
+                                    <!-- <p><i class="far fa-clock"></i>8:00 - 10:00</p> -->
+                                    <p><i class="fa fa-map"></i>ደብረ ብርሃን </p>
+                                </div>
+                                <div class="event-text">
+                                    <h3>ሀበሻ የአረጋውያንና ምስኪኖች  መርጃ  የልማት  ማህበርን በቻልነው እናግዝ</h3>
+                                    <p>
+                                        ሀበሻ የአረጋውያንና ምስኪኖች  መርጃ  የልማት  ማህበርን በቻልነው እናግዝ ብለን በጀመርነው ዘመቻ ከአንድ ነጥብ አንድ ሚሊየን ብር በላይ ከናንተ ደጋግ ወገኖቻችን አግኝተናል ። 
+                                         ሀበሻዎችም ይህንን ዛሬ በግልፅ አሳውቀውናል። 
+                                    </p>
+                                    <p>
+                                        በዚህ በጎ ተግባር የተሳተፋችሁ በሀገር ውስጥም በውጭም የምትገኙ ደጋግ ወገኖቻችን ፈጣሪ ጎዶሏችሁን ይሙላላችሁ ። ፀጋ በረከቱን ያብዛላችሁ ።  
+                                        ይህ ገንዘብ በማዕከሉ ለሚታገዙ 500 አረጋውያንና ምስኪኖች ሁለት ወራት እንኳን ያለ ስጋት መንከባከብ የሚያስችል አደለም እና በአብይ ፆምና በታላቁ የረመዳን ወር የበለጠ ድጋፋችንን በማድረግ የበረከቱ ተካፋይ እድንሆን በማዕከሉ ባሉ ወገኖቻችን ስም እጠይቃለን ። 
+                                    </p>
+                                    <!-- <a class="btn btn-custom" href="">Join Now</a> -->
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <section class="people-says-area pt-54 pb-20">
+            <div class="container">
+                <div class="row">
+                    <div class="col-sm-12">
+                        <div class="people-asy-title text-center">
+                            <h2>WHAT PEOPLE SAYS</h2>
+                            <img src="{% static 'img/title-bottom.png' %}" alt="">
+                        </div>
+                        <div class="people-say-slide">
+                            <!-- Start single people -->
+                            <div class="single-people text-center">
+                                <div class="people-say-image">
+                                    <img src="{% static 'img/volunteers/tseg.jpg' %}" style="border: #fff 1px solid; border-radius: 50%; height: 150px;" alt="">
+                                        <!-- <i class="fas fa-user"></i> -->
+                                </div>
+                                <div class="peoplp-say-text text-center">
+                                    <p>ሁለት በጣም ልዩ ልብ ያላቸው ፣ ሁሌም ከጎኔ የሚቆሙ ፣ ባለ መልካም ስብህና ልጆችን ስለ ሀበሻ አረጋዊያን ስነግራቸው የበኩላቸውን አድርገዋል ። </p>
+                                    <h5>ጸጋው ማሞ </h5>
+                                    <h6>በጎ አድራጊ</h6>
+                                </div>
+                            </div>
+                            <!-- End single people -->
+                            <!-- Start single people -->
+                            <div class="single-people text-center">
+                                <div class="people-say-image">
+                                    <i class="fas fa-user"></i>
+                                </div>
+                                <div class="peoplp-say-text text-center">
+                                    <p>Lorem ipsum dolor sit amet, con sectetur adipiscing elit. Vestibulum varius semper ligula, et molestie metus.</p>
+                                    <h5>Zafari Jamith</h5>
+                                    <h6>Director</h6>
+                                </div>
+                            </div>
+                            <!-- End single people -->
+                            <!-- Start single people -->
+                            <div class="single-people text-center">
+                                <div class="people-say-image">
+                                    <i class="fas fa-user"></i>
+                                </div>
+                                <div class="peoplp-say-text text-center">
+                                    <p>Lorem ipsum dolor sit amet, con sectetur adipiscing elit. Vestibulum varius semper ligula, et molestie metus.</p>
+                                    <h5>Zafari Jamith</h5>
+                                    <h6>Director</h6>
+                                </div>
+                            </div>
+                            <!-- End single people -->
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="blog-area pt-90 pb-90">
+            <div class="container">
+                <div class="row">
+                    <!-- Start section title -->
+                    <div class="col-sm-12">
+                        <div class="section-title text-center">
+                            <h2>LATEST FROM <span>BLOG</span></h2>
+                            <img src="{% static 'img/title-bottom.png' %}" alt="">
+                            <p>We create events aiming to spear the voice for children and gather for <br>support Please update with our events</p>
+                        </div>
+                    </div>
+                    <!-- End section title -->
+                </div>
+                <!-- Start blog -->
+                <div class="row gy-4 blog">
+                    <!-- Start single blog -->
+                    <div class="col-lg-4 col-md-6">
+                        <div class="single-blog add">
+                            <div class="blo-image-and-date">
+                                <img src="{% static 'img/blog/blog-one.jpg' %}" alt="">
+                                <a href="#">24 May</a>
+                            </div>
+                            <div class="blog-text">
+                                <h3><a href="#">እኛ ያለኛ ማ ???</a></h3>
+                                <p>
+                                    ማንኛውም ሰው የሚሰጠውና የሚረዳው ከተሰጠው ላይ እንጂ ከሌላ አይደለም።ፈጣሪ ለኛ ከመስጠት አቋርጦ እና ሠልችቶ አያውቅም።
+                                    ጤና ሰጥቶ ጉልበት ሠጥቶ ሠርተን እንድንበላ ሥራ ሠጥቶ እውቀት(ጥበብ ) ሠቶ ሀገር ሠቶ ሙሉ አካል ሠቶን እንጂ እኛማ ጉንፋን አሟሽሾ የሚገለን እንደወጣን የምንቀር ከንቱ ፍጥረታት ነን።
+                                    <!-- ሁሌም በጎ በጎውን ብቻ እናስብ በጎ በጎውን እንናገር በበጎ ብቻ እንተርጉም ያኔ ጤነኞችም ብሩካንም እንሆናለን።መስጠት መታደል ነው ለተቸገሩ ማካፈልም መመረጥ ነውና ለበጎ ሥራ እንትጋ።በጎ ለማድረግ ምንጊዜም አይረፍድም።
+                                    ቸር አውሎ ቸር ያሣድረን።የቁጣ ዘመኑ አልፎ የምህረቱ ላይ ያገናኘን። -->
+                                    °°°°°°
+                                </p>
+                                <a href="{% url 'blog_detail' pk=1 %}">Read More...</a>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- End single blog -->
+                    <!-- Start single blog -->
+                    <div class="col-lg-4 col-md-6">
+                        <div class="single-blog add">
+                            <div class="blo-image-and-date">
+                                <img src="{% static 'img/blog/blog1.jpg' %}" alt="">
+                                <a href="#">05 Feb</a>
+                            </div>
+                            
+                            <div class="blog-text">
+                                <h3><a href="#">እናመሠግናለን አባታችን! </a></h3>
+                                <p>አባታችን ብፁእ አቡነ ቀለሚንጦስ የሰሜን ሸዋ ሀገረ ስብከት ሊቀ ጳጳስ  የሰንበት ትምህርት ቤቶች ማደራጃ መምሪያ የበላይ  ጠባቂ እንዲሁም የሀበሻ አረጋዊያን የበላይ ጠባቂ   ናቸው ።
+                                    ብፁ አባታችን  በማንኛውም ወቅት በተደጋጋሚ  በሀበሻ የአረጋውያንና ምስኪኖች መርጃ ልማት ማህበር  በመገኘት አረጋዊያንን  የሚጠይቁ ፣ የሚያፅናኑ ፣ የሚያስተምሩ ፣ የሚባርኩ በአመትም  በቋሚነት 24,000 ብር የሚደግፉ አባታችን ናቸው ። 
+                                    ገናና ፋሲካንም በየዓመቱ  በዚሁ ማዕከል በመገኘት  ከወገኖቻቸው ጋር ያከብራሉ 
+                                    ይኸ አይበቃም ብለው  ዛሬ ደግሞ   የተጀመረውን የበጎ ስራ በመባረክ ፣ በመደገፍ #ሀያ_ሺህ_ብር ( 20,000 ) አግዘዋል ።</p>
+                                <a href="{% url 'blog_detail' pk=1 %}">Read More...</a>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- End single blog -->
+                    <!-- Start single blog -->
+                    <div class="col-lg-4 col-md-6">
+                        <div class="single-blog add">
+                            <div class="blo-image-and-date">
+                                <img src="{% static 'img/blog/blog-three.jpg' %}" alt="">
+                                <a href="#">24 May</a>
+                            </div>
+                            <div class="blog-text">
+                                <h3><a href="#">Lorem ipsum dolor sit amet</a></h3>
+                                <p>Lorem ipsum dolor sit amet, consectetur adipicing elit. Nullam feugiat dignissim metus, id vestibulum tellus Cras ante commodo.</p>
+                                <a href="{% url 'blog_detail' pk=1 %}">Read More...</a>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- End single blog -->
+                </div>
+                <!-- End blog -->
+            </div>
+        </section>
+
+        <section class="brand-logo-area pb-90">
+            <div class="container">
+                <div class="row">
+                    <!-- Start section title -->
+                    <div class="col-sm-12">
+                        <div class="section-title text-center">
+                            <h2>OUR <span>SPONSORS</span></h2>
+                            <img src="{% static 'img/title-bottom.png' %}" alt="">
+                        </div>
+                    </div>
+                    <!-- End section title -->
+                </div>
+                <!-- Start brand logo -->
+                <div class="row gy-3 brand-logo">
+                    <div class="col-lg-2 col-sm-4 col-6">
+                        <div class="b-logo">
+                            <!-- <a href=""><img src="{% static 'img/brand-logo/b-logo-one.png' %}" alt=""></a> -->
+                            <a href=""><img src="{% static 'img/logo/tewahdo.jpg' %}" style="height: 60px;" alt=""></a>
+                        </div>
+                    </div>
+                    <div class="col-lg-2 col-sm-4 col-6">
+                        <div class="b-logo">
+                            <!-- <a href=""><img src="{% static 'img/brand-logo/b-logo-two.png' %}" alt=""></a> -->
+                            <a href=""><img src="{% static 'img/logo/amc.png' %}" alt=""></a>
+                        </div>
+                    </div>
+                    <div class="col-lg-2 col-sm-4 col-6">
+                        <div class="b-logo">
+                            <a href=""><img src="{% static 'img/logo/debol.jpg' %}" style="height: 60px;" alt=""></a>
+                        </div>
+                    </div>
+                    <div class="col-lg-2 col-sm-4 col-6">
+                        <div class="b-logo">
+                            <a href=""><img src="{% static 'img/logo/dbu.jpg' %}" style="height: 60px;" alt=""></a>
+                        </div>
+                    </div>
+                    <div class="col-lg-2 col-sm-4 col-6">
+                        <div class="b-logo">
+                            <a href=""><img src="{% static 'img/logo/mama.jpg' %}" style="height: 60px;" alt=""></a>
+                        </div>
+                    </div>
+                    <div class="col-lg-2 col-sm-4 col-6">
+                        <div class="b-logo">
+                            <a href=""><img src="{% static 'img/logo/logo.png' %}" style="height: 60px;" alt=""></a>
+                        </div>
+                    </div>
+                </div>
+                <!-- End brand logo -->
+            </div>
+        </section>
+    
+        {% endblock %}

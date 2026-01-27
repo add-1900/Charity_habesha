@@ -1,0 +1,56 @@
+{% extends 'admin_core/base.html' %}
+{% load static %}
+{% block banks %} current {% endblock %}
+
+{% block title %}  Banks {% endblock %}
+
+{% block content %}
+    
+     <main id="pgmain">
+     <!-- Language: HTML, CSS -->
+
+
+   <a href="{% url 'contact:newDonate' %}"> <button class="tbtn btn-add">+ Add New Banks</button></a> <br><br>
+  <div class="np-2">
+    <table class="test">
+    <thead>
+      <tr>
+        <th>Bank logo</th>
+        <th>Bank name</th>
+        <th>Bank account</th>
+        <th>Actions</th>
+      </tr>
+    </thead>
+    {% for donate in donates %}
+        <tbody>
+      <tr>
+        {% if donate.bankLogo %}
+            <td><img src="{{donate.bankLogo.url}}" alt="" class="gallery_media"></td>
+       {% else %}
+             <td><img src="{% static '../media/bank_logo/default_logo.png' %}" alt="{{donate.bankName}}" class="banks-logo gallery_media"></td>
+        {% endif %}
+        <td>{{donate.bankName}}</td>
+        <td>{{donate.account}}</td>
+
+        <td>
+
+         <a href="{% url 'contact:editDonate' donate.id%}"> <button class="tbtn btn-edit">Edit</button></a>
+          <a href="{% url 'contact:deleteDonate' donate.id %}" 
+   class="tbtn btn-delete" 
+   onclick="return confirm('Are you sure to delete / {{donate.bankName}} / ?')">
+   Delete
+</a>
+
+        </td>
+      </tr>
+    </tbody>
+    {% endfor %}
+  </table>
+
+
+  </div>
+
+
+
+    </main>
+{% endblock content %}

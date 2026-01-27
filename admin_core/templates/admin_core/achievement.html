@@ -1,0 +1,67 @@
+{% extends 'admin_core/base.html' %}
+{% load static %}
+{% block achievement %} current {% endblock %}
+
+{% block title %}  Achievement {% endblock %}
+
+{% block content %}
+    
+     <main id="pgmain">
+     <!-- Language: HTML, CSS -->
+
+
+   <a href="{% url 'event:addAchievement' %}"> <button class="tbtn btn-add">+ Add New Achievements</button></a> <br><br>
+  <div class="np-2">
+    <table class="test">
+    <thead>
+      <tr>
+        <th>Achievement Image</th>
+        <th>Achievement</th>
+        <th>Recognition Img</th>
+        <th>Actions</th>
+      </tr>
+    </thead>
+    {% for achievement in achievements %}
+        <tbody>
+      <tr>
+        {% if achievement.achievement_img %}
+    <td><img src="{{ achievement.achievement_img.url }}" alt="" class="gallery_media"></td>
+{% else %}
+<td>-</td>
+{% endif %}
+
+
+{% if achievement.achievement %}
+    <td>{{ achievement.achievement }}</td>
+{% else %}
+<td>-</td>
+{% endif %}
+
+{% if achievement.recognition_img %}
+    <td><img src="{{ achievement.recognition_img.url }}" alt="" class="gallery_media"></td>
+{% else %}
+<td>-</td>
+{% endif %}
+
+        <td>
+
+         <a href="{% url 'event:editAchievement' achievement.id %}"> <button class="tbtn btn-edit">Edit</button></a>
+          <a href="{% url 'event:deleteAchievement' achievement.id %}" 
+   class="tbtn btn-delete" 
+   onclick="return confirm('Are you sure to delete ?')">
+   Delete
+</a>
+
+        </td>
+      </tr>
+    </tbody>
+    {% endfor %}
+  </table>
+
+
+  </div>
+
+
+
+    </main>
+{% endblock content %}

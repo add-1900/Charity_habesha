@@ -1,0 +1,105 @@
+{% extends 'admin_core/base.html' %}
+{% load static %}
+{% block gallery %} current {% endblock %}
+
+{% block title %}  Gallery {% endblock %}
+
+{% block content %}
+    
+
+    {% comment %} <table>
+        <tr>
+            <th>Bank name</th>
+            <th>Account</th>
+            <th>Logo</th>
+            <th>Action</th>
+        </tr>
+        {% for donate in donates %}
+            <tr>
+                <td>{{donate.bankName}}</td>
+                <td>{{donate.account}}</td>
+                {% if donate.bankLogo %}
+                    <td><img src="{{donate.bankLogo.url}}" alt="{{donate.bankName}}" class="banks-logo"></td>
+                {% else %}
+                    <td><img src="{% static '../media/bank_logo/default_logo.jfif' %}" alt="{{donate.bankName}}" class="banks-logo"></td>
+                {% endif %}
+                <td><a href="{% url 'contact:editDonate' donate.id %}" style="color:#000">Edit</a> | <a href="" style="color:#000">delete</a></td>
+            </tr>
+        {% endfor %}
+    </table> {% endcomment %}
+     <main id="pgmain">
+     <!-- Language: HTML, CSS -->
+
+
+   <a href="{% url 'gallery:newGallery' %}"> <button class="tbtn btn-add">+ Add New Gallery</button></a> <br><br>
+  <div class="np-2">
+    <table class="test">
+    <thead>
+      <tr>
+        <th>Caption</th>
+        <th>Image</th>
+        <th>Category</th>
+        <th>Actions</th>
+      </tr>
+    </thead>
+    {% for gallery in page_obj %}
+        <tbody>
+      <tr>
+        <td>{{gallery.caption}}</td>
+        {% if gallery.is_image %}
+            <td><img src="{{gallery.media_file.url}}" alt="" class="gallery_media"></td>
+       {% elif gallery.is_video %}
+            <td><video src="{{gallery.media_file.url}}" alt="Video thumbnail" class="gallery_media"></video></td>
+        {% endif %}
+        <td>{{gallery.category}}</td>
+
+        <td>
+
+         <a href="{% url 'gallery:editGallery' gallery.id %}"> <button class="tbtn btn-edit">Edit</button></a>
+          <a href="{% url 'gallery:deleteGallery' gallery.id %}" onclick="return confirm('Are you sure to delete ?')"><button class="tbtn btn-delete">Delete</button></a>
+        </td>
+      </tr>
+    </tbody>
+    {% endfor %}
+  </table>
+
+  <table class="sx">
+   <thead>
+      <tr>
+        <th>Category</th>
+        <th>Quantity</th>
+      </tr>
+    </thead>
+ <tbody>
+    {% for category in categories %}
+        <tr>
+            <td>{{category.name}}</td>
+            <td>{{category.galleries.count}}</td>
+      </tr>
+    {% endfor%}
+    </tbody>
+  </table>
+  
+
+  </div>
+
+<div class="pagination">
+  <span class="step-links">
+    {% if page_obj.has_previous %}
+      <a href="?page=1">&laquo; first</a>
+      <a href="?page={{ page_obj.previous_page_number }}">previous</a>
+    {% endif %}
+
+    <span class="current">
+      Page {{ page_obj.number }} of {{ page_obj.paginator.num_pages }}
+    </span>
+
+    {% if page_obj.has_next %}
+      <a href="?page={{ page_obj.next_page_number }}">next</a>
+      <a href="?page={{ page_obj.paginator.num_pages }}">last &raquo;</a>
+    {% endif %}
+  </span>
+</div>
+
+    </main>
+{% endblock content %}

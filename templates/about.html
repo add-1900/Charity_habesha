@@ -1,0 +1,210 @@
+
+
+{% extends 'base.html' %}
+{% load static %}
+{% block about %} active-nav {% endblock %}
+
+{% block page %} About Us{% endblock %}
+{% block title %} About us {% endblock %}
+
+    {% block content %}
+    
+        <section class="about-content-area pt-90 pb-60">
+            <div class="container">
+                <div class="row gy-5">
+                    <div class="col-lg-6">
+                        <div class="about-content">
+                            <!-- Start section title -->
+                            <div class="section-title text-center">
+                                <h2>About <span>Us</span></h2>
+                                <img src="{% static 'img/title-bottom.png' %}" alt="">
+                            </div>
+                            <!-- End section title -->
+                            <p>Lorem ipsum dolor sit amet, consectetur adipi elit. Cras mollis ligula mauris, vitae porttitor nunc maximus Integer fringilla place acLorem ipsum dolor sit amet, consectetur adipiscing elit. Cras mauris, vitae porttitor nunc
+                                maximus a. Integer fringilla placerat leo ac bibendum. Quisque et neque eu magna cula pellentesque. Nam volutpat scelerisque tellus, vel ultrices arcu blandit vel. Curabitur semper cursus nulla, et accumsan nisl eleifend
+                                a. Integer vitae nisi quis arcu vehicula pharetra ac blandit purus. </p>
+                            <p>Lorem ipsum dolor sit amet, consectetur adipi elit. Cras mollis ligula mauris, vitae porttitor nunc maximus Integer fringilla place acLorem ipsum dolor sit amet, consectetur adipiscing elit. Cras mauris, vitae porttitor nunc
+                            maximus a. Integer fringilla placerat leo ac bibendum. Quisque et neque eu magna cula pellentesque. Nam volutpat scelerisque tellus, vel ultrices arcu blandit vel. Curabitur semper cursus nulla, et accumsan nisl eleifend
+                            a. Integer vitae nisi quis arcu vehicula pharetra ac blandit purus.</p>
+                        
+                            
+                        </div>
+                    </div>
+                    <div class="col-lg-6">
+                        <div class="about-image">
+                            <img src="{% static 'img/about/about-image.jpg' %}" alt="">
+                        </div>
+                    </div>
+                </div>
+                <p>Lorem ipsum dolor sit amet, consectetur adipi elit. Cras mollis ligula mauris, vitae porttitor nunc maximus Integer fringilla place acLorem ipsum dolor sit amet, consectetur adipiscing elit. Cras mauris, vitae porttitor nunc
+                maximus a. Integer fringilla placerat leo ac bibendum. Quisque et neque eu magna cula pellentesque. Nam volutpat scelerisque tellus, vel ultrices arcu blandit vel. Curabitur semper cursus nulla, et accumsan nisl eleifend
+                a. Integer vitae nisi quis arcu vehicula pharetra ac blandit purus.</p>
+            </div>
+        
+        </section>
+
+        
+        <section class="help-us-area pt-80 pb-80">
+            <div class="container">
+                <div class="row gy-4 help-us-content-area">
+                    <!-- Start single help -->
+                    <div class="col-md-4 col-sm-6">
+                        <div class="single-help">
+                            <div class="help-icon">
+                                <i class="fas fa-rocket" aria-hidden="true"></i>
+                            </div>
+                            <div class="help-text">
+                                <h3>Mission</h3>
+                                <p>Lorem ipsum dolor sit amet, risus adipiscing elit. Praesent laoreet condimentum quam, sit amet congue risus lobortis quis.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- End single help -->
+                    <!-- Start single help -->
+                    <div class="col-md-4 col-sm-6">
+                        <div class="single-help">
+                            <div class="help-icon">
+                                <i class="fa fa-bullseye" aria-hidden="true"></i>
+                            </div>
+                            <div class="help-text">
+                                <h3>vision</h3>
+                                <p>Lorem ipsum dolor sit amet, risus adipiscing elit. Praesent laoreet condimentum quam, sit amet congue risus lobortis quis.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- End single help -->
+                    <!-- Start single help -->
+                    <div class="col-md-4 col-sm-6">
+                        <div class="single-help">
+                            <div class="help-icon">
+                                <i class="fa fa-trophy" aria-hidden="true"></i>
+                            </div>
+                            <div class="help-text">
+                                <h3>Goal</h3>
+                                <p>Lorem ipsum dolor sit amet, risus adipiscing elit. Praesent laoreet condimentum quam, sit amet congue risus lobortis quis.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- End single help -->
+                </div>
+            </div>
+        </section>
+        
+        <section class="finish-project ptb-114">
+            <div class="container">
+                <div class="row">
+                    <!-- Start single project -->
+                    <div class="col-md-3 col-6">
+                        <div class="single-project text-center">
+                            <h2 class="counter" data-count="1250">0</h2>
+                            <h3>Finish Projects</h3>
+                        </div>
+                    </div>
+                    <!-- End single project -->
+                    <!-- Start single project -->
+                    <div class="col-md-3 col-6">
+                        <div class="single-project text-center">
+                            <h2 class="counter" data-count="1400">0</h2>
+                            <h3>Creative Materials</h3>
+                        </div>
+                    </div>
+                    <!-- End single project -->
+                    <!-- Start single project -->
+                    <div class="col-md-3 col-6">
+                        <div class="single-project text-center">
+                            <h2 class="counter" data-count="1450">0</h2>
+                            <h3>Experience Materials</h3>
+                        </div>
+                    </div>
+                    <!-- End single project -->
+                    <!-- Start single project -->
+                    <div class="col-md-3 col-6">
+                        <div class="single-project text-center">
+                            <h2 class="counter" data-count="1700">0</h2>
+                            <h3>Professinal awards</h3>
+                        </div>
+                    </div>
+                    <!-- End single project -->
+                </div>
+            </div>
+        </section>
+        
+        <section class="about-content-area pt-90 pb-60 video">
+            <video autoplay muted loop class="bg-video">
+                <source src="{% static 'img/about-video.mp4' %}" type="video/mp4">
+            </video>
+            <div class="container">
+                <div class="row gy-5">
+                    
+                    <div class="col-lg-6">
+                    <div class="about-image">
+                        <img src="{% static 'img/about/about-image.jpg' %}" alt="">
+                    </div>
+                </div>
+        
+                <div class="col-lg-6">
+                    <div class="about-content">
+                    
+                    <!-- Start section title -->
+                    <div class="section-title text-center">
+                        <h2 style="color: #fff;">Our <span>History</span></h2>
+                        <img src="{% static 'img/title-bottom.png' %}" alt="">
+                    </div>
+                    <!-- End section title -->
+                        <p>Lorem ipsum dolor sit amet, consectetur adipi elit. Cras mollis ligula mauris, vitae porttitor nunc maximus Integer fringilla place acLorem ipsum dolor sit amet, consectetur adipiscing elit. Cras mauris, vitae porttitor nunc
+                            maximus a. Integer fringilla placerat leo ac bibendum. Quisque et neque eu magna cula pellentesque. Nam volutpat scelerisque tellus, vel ultrices arcu blandit vel. Curabitur semper cursus nulla, et accumsan nisl eleifend
+                            a. Integer vitae nisi quis arcu vehicula pharetra ac blandit purus. </p>
+                        <p>Lorem ipsum dolor sit amet, consectetur adipi elit. Cras mollis ligula mauris, vitae porttitor nunc maximus Integer fringilla place acLorem ipsum dolor sit amet, consectetur adipiscing elit. Cras mauris, vitae porttitor nunc
+                        maximus a. Integer fringilla placerat leo ac bibendum. Quisque et neque eu magna cula pellentesque. Nam volutpat scelerisque tellus, vel ultrices arcu blandit vel. Curabitur semper cursus nulla, et accumsan nisl eleifend
+                        a. Integer vitae nisi quis arcu vehicula pharetra ac blandit purus.</p>
+                    
+                        
+                    </div>
+                </div>
+            </div>
+            </div>
+        
+        </section>
+        
+        
+  
+
+    {% endblock %}
+
+    
+    <section class="about-content-area pt-90 pb-60">
+        <div class="container">
+            <div class="row gy-5">
+    
+            <div class="col-lg-6" style="z-index: 1;">
+                <div class="about-content">
+    
+                    <!-- Start section title -->
+                    <div class="section-title text-center">
+                    <h2>Our <span>History</span></h2>
+                    <img src="{% static 'img/title-bottom.png' %}" alt="">
+                </div>
+                <!-- End section title -->
+                    
+                    <p>Lorem ipsum dolor sit amet, consectetur adipi elit. Cras mollis ligula mauris, vitae porttitor nunc maximus Integer fringilla place acLorem ipsum dolor sit amet, consectetur adipiscing elit. Cras mauris, vitae porttitor nunc
+                        maximus a. Integer fringilla placerat leo ac bibendum. Quisque et neque eu magna cula pellentesque. Nam volutpat scelerisque tellus, vel ultrices arcu blandit vel. Curabitur semper cursus nulla, et accumsan nisl eleifend
+                        a. Integer vitae nisi quis arcu vehicula pharetra ac blandit purus. </p>
+                    <p>Lorem ipsum dolor sit amet, consectetur adipi elit. Cras mollis ligula mauris, vitae porttitor nunc maximus Integer fringilla place acLorem ipsum dolor sit amet, consectetur adipiscing elit. Cras mauris, vitae porttitor nunc
+                        maximus a. Integer fringilla placerat leo ac bibendum. Quisque et neque eu magna cula pellentesque. Nam volutpat scelerisque tellus, vel ultrices arcu blandit vel. Curabitur semper cursus nulla, et accumsan nisl eleifend
+                        a. Integer vitae nisi quis arcu vehicula pharetra ac blandit purus.</p>
+                    
+                    
+                </div>
+            </div>
+                
+                <div class="col-lg-6" style="z-index: 1;">
+                <div class="about-image">
+                    <img src="{% static 'img/about/about-image.jpg' %}" alt="">
+                </div>
+            </div>
+    
+        
+        </div>
+        </div>
+    
+    </section>

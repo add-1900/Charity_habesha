@@ -1,0 +1,81 @@
+
+
+
+{% extends 'base.html' %}
+{% load static %}
+{% block blog %} active-nav {% endblock %}
+
+{% block page %} Blogs {% endblock %}
+{% block title %} Blog {% endblock %}
+
+    {% block content %}
+    
+        <section class="blog-area pt-90 pb-90">
+            <div class="container">
+                <div class="row">
+                    <!-- Start section title -->
+                    <div class="col-sm-12">
+                        <div class="section-title text-center">
+                            <h2>LATEST FROM <span>BLOG</span></h2>
+                            <img src="{% static 'img/title-bottom.jpg' %}" alt="">
+                            <p>We create events aiming to spear the voice for children and gather for <br>support Please update with our events</p>
+                        </div>
+                    </div>
+                    <!-- End section title -->
+                </div>
+                <!-- Start blog -->
+                <div class="row gy-4 blog">
+                    
+                    <!-- Start single blog -->
+                    <div class="col-lg-4 col-md-6">
+                        <div class="single-blog add">
+                            <div class="blo-image-and-date">
+                                <img src="{% static 'img/blog/blog-one.jpg' %}" alt="">
+                                <a href="#">24 may</a>
+                            </div>
+                            <div class="blog-text">
+                                <h3><a href="#">Lorem ipsum dolor sit amet</a></h3>
+                                <p>Lorem ipsum dolor sit amet, consectetur adipicing elit. Nullam feugiat dignissim metus, id vestibulum tellus Cras ante commodo.</p>
+                                <a href="{% url 'blog_detail' pk=1 %}">Read More...</a>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- End single blog -->
+
+                    <!-- Start single blog -->
+                    <div class="col-lg-4 col-md-6">
+                        <div class="single-blog add">
+                            <div class="blo-image-and-date">
+                                <img src="{% static 'img/blog/blog-two.jpg' %}" alt="">
+                                <a href="#">24 may</a>
+                            </div>
+                            <div class="blog-text">
+                                <h3><a href="#">Lorem ipsum dolor sit amet</a></h3>
+                                <p>Lorem ipsum dolor sit amet, consectetur adipicing elit. Nullam feugiat dignissim metus, id vestibulum tellus Cras ante commodo.</p>
+                                <a href="{% url 'blog_detail' pk=1 %}">Read More...</a>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- End single blog -->
+                    <!-- Start single blog -->
+                    <div class="col-lg-4 col-md-6">
+                        <div class="single-blog add">
+                            <div class="blo-image-and-date">
+                                <img src="{% static 'img/blog/blog-three.jpg' %}" alt="" style="border-top-right-radius: 50px;">
+                                <a href="#">24 may</a>
+                            </div>
+                            <div class="blog-text">
+                                <h3><a href="#">Lorem ipsum dolor sit amet</a></h3>
+                                <p>Lorem ipsum dolor sit amet, consectetur adipicing elit. Nullam feugiat dignissim metus, id vestibulum tellus Cras ante commodo.</p>
+                                <a href="{% url 'blog_detail' pk=1 %}">Read More...</a>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- End single blog -->
+                </div>
+                <!-- End blog -->
+            </div>
+        </section>
+        
+    
+    {% endblock %}

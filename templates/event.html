@@ -1,0 +1,51 @@
+
+
+
+{% extends 'base.html' %}
+{% load static %}
+{% block event %} active-nav {% endblock %}
+
+{% block page %} Events{% endblock %}
+{% block title %} Events {% endblock %}
+
+    {% block content %}
+    
+        <div class="event">
+            <div class="container">
+                <div class="section-header text-center">
+                    <div class="section-title text-center">
+                        <h2>Upcoming <span>Events</span></h2>
+                        <img src="{% static 'img/title-bottom.png' %}" alt="">
+                        <p>We create events aiming to pear to the voice for children and gather for support. <br>Please update with our events and confirm you presence.</p>
+                </div>
+                </div>
+                <div class="row">
+                    {% for event in events %}
+                        <div class="col-lg-6">
+                            <div class="event-item">
+                                <img src="{{event.image.url}}" alt="{{event.title}}">
+                                <div class="event-content">
+                                    <div class="event-meta">
+                                        <p><i class="fa fa-calendar-alt"></i>{{event.date}}</p>
+                                        <p><i class="far fa-clock"></i>{{event.start_time}} - {{event.end_time}}</p>
+                                        <p><i class="fa fa-map"></i>{{event.location}}</p>
+                                    </div>
+                                    <div class="event-text">
+                                        <h3>{{event.title}}</h3>
+                                        <p>
+                                            {{event.description}}
+                                        </p>
+                                        <a class="btn btn-custom" href="">Join Now</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    
+                    
+                    {% endfor %}
+                </div>
+            </div>
+        </div>
+
+
+    {% endblock %}

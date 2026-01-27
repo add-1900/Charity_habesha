@@ -1,0 +1,66 @@
+{% extends 'admin_core/base.html' %}
+{% load static %}
+{% block message %} current {% endblock %}
+
+{% block page %} Message {% endblock %}
+{% block title %}  Message {% endblock %}
+
+{% block content %}
+  <div class="wrap">
+    
+
+    <div class="panel">
+      <div class="panel-header">
+        <div class="meta">
+          <div class="meta-item"><span class="dot"></span>messages: {{total_msg}}</div>
+        </div>
+      </div>
+
+      <div class="messages">
+        <!-- Message card -->
+        {% for msg in page_obj%}
+            <article class="message" aria-label="Message from user">
+                <div class="avatar">User</div>
+                <div class="content">
+                    <div class="row">
+                        <div class="sender">{{msg.name}}, {{msg.email}}</div>
+                        <time class="timestamp" datetime="2025-12-27T09:42:00Z">{{msg.submited_at}}</time>
+                    </div>
+                    <p class="text">
+                        {{msg.message}}
+                    </p>
+                    <div class="row">
+                        <div class="actions">
+                            <a href="{% url 'deleteMessage' msg.id %}" onclick="return confirm('Are you sure to delete / {{msg.name}} / ?')"><button class="tbtn btn-delete">Delete</button></a>
+                        </div>
+                    </div>
+                </div>
+             </article>
+        {% endfor %}
+
+      
+      <div class="footer">
+        <div class="pagination">
+          <span class="step-links">
+            {% if page_obj.has_previous %}
+              <a href="?page=1">&laquo; first</a>
+              <a href="?page={{ page_obj.previous_page_number }}">previous</a>
+            {% endif %}
+
+            <span class="current">
+              Page {{ page_obj.number }} of {{ page_obj.paginator.num_pages }}
+            </span>
+
+            {% if page_obj.has_next %}
+              <a href="?page={{ page_obj.next_page_number }}">next</a>
+              <a href="?page={{ page_obj.paginator.num_pages }}">last &raquo;</a>
+            {% endif %}
+          </span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+
+{% endblock %}
+

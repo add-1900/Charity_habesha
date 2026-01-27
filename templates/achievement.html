@@ -1,0 +1,97 @@
+
+
+
+{% extends 'base.html' %}
+{% load static %}
+{% block achievement %} active-nav {% endblock %}
+
+{% block page %} Achievements{% endblock %}
+{% block title %} Achievements {% endblock %}
+
+    {% block content %}
+    
+        <section class="what-we-do-area pt-90 pb-90">
+            <div class="container">
+                <div class="row">
+                    <!-- Start section title -->
+                    <div class="col-sm-12">
+                        <div class="section-title text-center">
+                            <h2>Our <span>Achievements</span></h2>
+                            <img src="{% static 'img/title-bottom.png'%}" alt="">
+                            <p>We create events aiming to pear to the voice for children and gather for support. <br>Please update with our events and confirm you presence.</p>
+                        </div>
+                    </div>
+                    <!-- End section title -->
+                </div>
+                <div class="row gy-4 what-we-do">
+                    <!-- Start single we do -->
+                    {% for achievement in achievements %}
+                        {% if achievement.achievement_img and achievement.achievement%}
+
+                        <div class="col-lg-4 col-md-6">
+                            <div class="single-we-do">
+                                <div class="we-do-image achi_img">
+                                    <img src="{{achievement.achievement_img.url}}" alt="{{achievement.achievement}}" class="achi_img">
+                                    <img src="{% static 'img/certificate/certificate.png'%}" alt="" class="let">
+                                </div>
+                                <div class="we-do-text">
+                                    <h5>{{achievement.achievement}}</h5>
+                                </div>
+                            </div>
+                        </div>
+                        {% endif %}
+                    {% endfor %}
+                </div>
+            </div>
+        </section>
+        
+        <section class="what-we-do-area pt-90 pb-90" style="margin-top: -45px;">
+            <div class="container">
+                <div class="row">
+                    <!-- Start section title -->
+                    <div class="col-sm-12">
+                        <div class="section-title text-center">
+                            <h2>Our <span> Recognitions </span></h2>
+                            <img src="{% static 'img/title-bottom.png'%}" alt="">
+                            <p>We create events aiming to pear to the voice for children and gather for support. <br>Please update with our events and confirm you presence.</p>
+                        </div>
+                    </div>
+                    <!-- End section title -->
+                </div>
+                <div class="row gy-4 what-we-do">
+                    <!-- Start single we do -->
+                    <div class="col-lg-4 col-md-6">
+                        <div class="single-we-do">
+                            <div class="we-do-image">
+                                <img src="{% static 'img/certificate/certificates.jpg'%}" alt="">
+                            </div>
+                        </div>
+                    </div>
+                    <!-- End single we do -->
+                    <!-- Start single we do -->
+                    {% for achievement in achievements%}
+                        {% if achievement.recognition_img %}
+                            <div class="col-lg-4 col-md-6">
+                                <div class="single-we-do">
+                                    <div class="we-do-image">
+                                        <img src="{{achievement.recognition_img.url}}" alt="">
+                                    </div>
+                                </div>
+                            </div>
+                        {% endif %}
+                    {% endfor %}
+                    <!-- End single we do -->
+                    <!-- Start single we do -->
+                    <div class="col-lg-4 col-md-6">
+                        <div class="single-we-do mt-sm-30">
+                            <div class="we-do-image">
+                            <img src="{% static 'img/certificate/certificates.jpg'%}" alt="">
+                            </div>
+                        </div>
+                    </div>
+                    <!-- End single we do -->
+                </div>
+            </div>
+        </section>
+
+    {% endblock %}

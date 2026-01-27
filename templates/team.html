@@ -1,0 +1,57 @@
+
+{% extends 'base.html' %}
+{% load static %}
+{% block team %} active-nav {% endblock %}
+
+{% block page %} Our Team {% endblock %}
+{% block title %} Team {% endblock %}
+
+    {% block content %}
+    
+        <section class="our-volunteers-area pt-90 pb-90">
+            <div class="container">
+                <div class="row">
+                    <!-- Start section title -->
+                    <div class="col-sm-12">
+                        <div class="section-title text-center">
+                            <h2>MEET OUR <span>VOLUNTEERS</span></h2>
+                            <img src="{% static 'img/title-bottom.png' %}" alt="">
+                            <p>We create events aiming to pear to the voice for children and gather for support. <br>Please update with our events and confirm you presence.</p>
+                        </div>
+                    </div>
+                    <!-- End section title -->
+                </div>
+                <div class="row gy-4 our-volunteers" style="max-height: 1%">
+                    <!-- Start single volunteer -->
+                    
+
+                   {% for member in members %}
+    <div class="col-lg-3 col-sm-6">
+        <div class="single-volunteer">
+            <div class="volunteer-image-and-social">
+                <img src="{{ member.member_img.url }}" alt="">
+                <div class="volunteer-social">
+                    {% for media in member.social_links.all %}
+                        <a href="{{ media.url }}">
+                            <i class="fab fa-{{ media.platform|lower }}"></i>
+                        </a>
+                    {% endfor %}
+                </div>
+            </div>
+            <div class="volunteer-title text-center">
+                <h5>{{ member.name }}</h5>
+                <p>{{ member.department }}</p>
+            </div>
+        </div>
+    </div>
+{% endfor %}
+
+                    <!-- End single volunteer -->
+                    <!-- Start single volunteer -->
+                    
+                </div>
+            </div>
+        </section>
+  
+
+    {% endblock %}
